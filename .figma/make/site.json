@@ -1,0 +1,10 @@
+{
+  "description": "Shop professional telescopes, binoculars, scopes, and optical accessories, or request custom OEM/ODM solutions for outdoor exploration and business needs.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
